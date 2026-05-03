@@ -1,0 +1,92 @@
+{
+  "project_info": {
+    "project_number": "812869096907",
+    "project_id": "thisorthat-f88a8",
+    "storage_bucket": "thisorthat-f88a8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:812869096907:android:ccf2496a745ba03533124e",
+        "android_client_info": {
+          "package_name": "com.example.versus_admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "812869096907-ou0ivdn6ghnts1opv8jkiaivat8iv5m6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDV1bpBLs_ubKeYjTqasdZ8mrxQHDvA9Yg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "812869096907-ou0ivdn6ghnts1opv8jkiaivat8iv5m6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:812869096907:android:b034f71913f8f4fb33124e",
+        "android_client_info": {
+          "package_name": "com.praveen.vsapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "812869096907-co5itmm3f99bt6linshfa16f8ipf7684.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.praveen.vsapp",
+            "certificate_hash": "c4b1e3dc89c7dd46bd01a21e18ddb20276deca90"
+          }
+        },
+        {
+          "client_id": "812869096907-hsfoop43ngngbpj2c131f2t0gq3fuddm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.praveen.vsapp",
+            "certificate_hash": "8d1932a624e474baee2a5304700df8ba69a8ff49"
+          }
+        },
+        {
+          "client_id": "812869096907-pi399e3i1a6ln3dd41st4cc3ncmsplbo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.praveen.vsapp",
+            "certificate_hash": "1d9c11f6880555791db2d9af49c0b398d2a8efb3"
+          }
+        },
+        {
+          "client_id": "812869096907-ou0ivdn6ghnts1opv8jkiaivat8iv5m6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDV1bpBLs_ubKeYjTqasdZ8mrxQHDvA9Yg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "812869096907-ou0ivdn6ghnts1opv8jkiaivat8iv5m6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
